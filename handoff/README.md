@@ -83,9 +83,10 @@ Out of scope: attendance per lesson, staff attendance, public lookup by NISN.
   encodes a real requirement (offline stations, clock checks, idempotent sync),
   that requirement is restated in `03-quality-requirements.md`.
 - **UI design system.** The target repo has its own design; `docs/08` visuals,
-  colors, components and CSS do not carry over. Only the rule that every
-  status is shown as color + icon + text, and the Indonesian writing tone,
-  are worth keeping (`03-quality-requirements.md`).
+  colors, components and CSS do not carry over. Worth keeping: every daily
+  status is shown with color + icon + short letter + text, never color alone
+  (docs/08 §4.2, UI-12), and the Indonesian writing tone for screen text
+  (`03-quality-requirements.md` §5).
 - **Code.** Not portable across stacks. `04-implementation-status.md`
   describes the logic and the edge cases its tests pin down.
 
